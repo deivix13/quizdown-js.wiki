@@ -1,7 +1,6 @@
 # ⭐️ General added features
 
 
-- Dockerization of both repositories: [ghcertified](https://github.com/FidelusAleksander/ghcertified) and [quizdown-js](https://github.com/bonartm/quizdown-js)
 - Bookmark button to save questions that can be answered before ending the quiz.
 
 ## ⚙️ 0.6.1
