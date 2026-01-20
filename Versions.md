@@ -4,7 +4,7 @@
 - Dockerization of both repositories: [ghcertified](https://github.com/FidelusAleksander/ghcertified) and [quizdown-js](https://github.com/bonartm/quizdown-js)
 - Bookmark button to save questions that can be answered before ending the quiz.
 
-## 0.6.1
+## ⚙️ 0.6.1
 
 - ***Add flag bookmark***
     
@@ -24,7 +24,7 @@
       - [ ] Add "Finish anyway" confirmation button
 
 ---
-## 0.6.0
+## ⚙️ 0.6.0
 
 - Add docker to ghcertified and quizdown.
     
@@ -35,7 +35,7 @@
     
     **Structure**
     
-    ```jsx### ## # 
+    ```jsx 
     root
      |
      |———ghcertified
