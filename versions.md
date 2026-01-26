@@ -12,12 +12,3 @@
     - [x] Add bookmark translations.
     
     - [x] Add logic to save questions that can be answered later.
-    
-- ***Add finishing practice test early***
-
-     - [ ] Add stop icon to finish early.
-
-    - [ ] Add confirmation modal when the user finishes the test early
-      - [ ] Show number of answered questions
-      - [ ] Show number of unanswered questions
-      - [ ] Add "Finish anyway" confirmation button
